@@ -1,0 +1,10 @@
+Ejercicio 6 - Banco
+
+Escribir una clase controladora en cuyo main se creen 2 cuentas bancarias y a continuación presente al usuario un menú de opciones de manejo de esas cuentas. Las opciones que se presentan al usuario serán :
+
+1.- Sacar dinero de la cuenta
+2.- Ingresar dinero en la cuenta
+3.- Hacer una transferencia entre cuentas
+0.- Salir
+
+El programa seguirá en bucle hasta que el usuario escriba un cero.
